@@ -33,3 +33,7 @@ Restart Claude Code. The installer adds `statusLine` and `subagentStatusLine` to
 To update: `git pull`. Run the installer again only if you move the folder.
 
 The branch symbol can be changed with `AGENT_BOARD_BRANCH_SYMBOL` (e.g. `⑂` or `git:`).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
